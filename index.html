@@ -1,0 +1,96 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tanzania AI Assistant</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<div class="container">
+
+    <aside class="sidebar">
+        <h2>🌍 Tanzania AI</h2>
+
+        <p class="side-text">Explore Tanzania</p>
+
+        <div class="side-link">💬 New Chat</div>
+        <div class="side-link">📍 Regions</div>
+      <a href="" class="bas">MODEST's ai</a>
+        
+        <div class="side-link">ℹ About</div>
+
+        <div class="footer">
+            Tanzania Region Assistant
+        </div>
+    </aside>
+
+
+    <main class="main-content">
+
+        <header class="topbar">
+            <h3>Region Assistant</h3>
+            <span>● Online</span>
+        </header>
+
+
+        <section class="chat-area" id="chatBox">
+
+            <div class="welcome">
+                <div class="welcome-icon">🌍</div>
+
+                <h1>Hello, Karibu!</h1>
+
+                <p>
+                    Ask me anything about regions
+                    and their features in Tanzania.
+                </p>
+
+                <div class="suggestions">
+                    <button onclick="useQuestion('What are the economic activities in Mwanza?')">
+                        Economic activities in Mwanza
+                    </button>
+
+                    <button onclick="useQuestion('Tell me about tourism in Arusha.')">
+                        Tourism in Arusha
+                    </button>
+
+                    <button onclick="useQuestion('What is Dodoma known for?')">
+                        About Dodoma
+                    </button>
+                </div>
+            </div>
+
+        </section>
+
+
+        <div class="input-section">
+
+            <input
+                type="text"
+                id="question"
+                placeholder="Ask about any region in Tanzania..."
+            >
+
+            <button id="sendBtn" onclick="askAI()">
+                Send ↑
+            </button>
+
+        </div>
+
+        <p class="note">
+            Tanzania AI Assistant • Information may vary by source and year.
+        </p>
+
+    </main>
+
+</div>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>
